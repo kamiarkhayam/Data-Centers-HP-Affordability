@@ -1,0 +1,29 @@
+name: temoa-py3.11
+channels:
+  - conda-forge
+  # add gurobi here only if you want gurobi in the env:
+  # - gurobi
+channel_priority: strict
+dependencies:
+  - python=3.11
+  - pyomo>=6.8
+  - ipython
+  - matplotlib
+  - pandas
+  - numpy
+  - scipy
+  - joblib
+  - salib            # package name on conda-forge is lowercase
+  - pyDOE2           # replaces the obsolete "pydoe"
+  - pyutilib
+  - glpk
+  - graphviz         # binaries for dot; useful with python-graphviz
+  - python-graphviz
+  - ipykernel
+  - seaborn
+  - tabulate
+  - xlsxwriter
+  - plotly
+  - pyam
+  - pip
+  # - gurobi         # prefer installing this separately after the env is created
